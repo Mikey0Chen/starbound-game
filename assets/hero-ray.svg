@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+<defs><linearGradient id="gold" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff9ad"/><stop offset=".45" stop-color="#ffe24b"/><stop offset="1" stop-color="#cc881b"/></linearGradient><linearGradient id="dark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#45515c"/><stop offset="1" stop-color="#141c27"/></linearGradient></defs>
+<g stroke="#604323" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+<!-- Angular lightning wings, black inner edges and gold feather tips. -->
+<path d="M35 43L15 21l2 17L1 30l10 22-9 3 27 12 8-9M61 43l20-22-2 17 16-8-10 22 9 3-27 12-8-9" fill="url(#gold)"/>
+<path d="M32 48L18 37l7 15-11-3 15 12M64 48l14-11-7 15 11-3-15 12" fill="#30313b" stroke="none"/>
+<path d="M26 42l-5-7M70 42l5-7" stroke="#fff8ab"/>
+<g transform="translate(0,0)"><path d="M35 61h11l-2 18-8 6-6-6z" fill="url(#dark)"/><path d="M33 72l11-2-2 11-7 5-6-6z" fill="url(#gold)"/><path d="M34 82l8-1 3 7H25l3-4z" fill="url(#gold)"/><path d="M27 88l2-4M33 88l1-4M40 88v-3" stroke="#fff8bd"/></g>
+<g transform="translate(0,0)"><path d="M50 61h11l6 18-6 6-9-6z" fill="url(#dark)"/><path d="M52 70l11 2 5 8-6 6-8-5z" fill="url(#gold)"/><path d="M54 81l8 1 6 2 3 4H51z" fill="url(#gold)"/><path d="M56 88v-3M63 88l-1-4M69 88l-3-4" stroke="#fff8bd"/></g>
+<path d="M33 36l15-5 15 5 4 14-10 17H39L29 51z" fill="url(#dark)"/>
+<path d="M33 38l10 5 5-7 5 7 10-5-3 12-8 2-4-7-4 7-8-2z" fill="url(#gold)"/>
+<path d="M45 51l5 1-4 6h6l-7 9 1-7h-4z" fill="#ffeb67" stroke="none"/>
+<g transform="rotate(0 28 43)"><path d="M25 38l8 6-5 14-8 4-3-9z" fill="url(#dark)"/><path d="M22 39l7-6 8 9-8 5-8-1z" fill="url(#gold)"/><path d="M20 51l9 3-2 11-7 4-7-8z" fill="url(#gold)"/><path d="M15 62l3 7 3-4 3 4 2-6" fill="#fff4ba"/></g>
+<g transform="rotate(0 68 43)"><path d="M62 44l9-6 8 15-3 9-8-4z" fill="url(#dark)"/><path d="M59 42l8-9 8 6 1 7-8 1z" fill="url(#gold)"/><path d="M67 54l9-3 7 10-7 8-7-4z" fill="url(#gold)"/><path d="M70 63l2 6 3-4 3 4 3-7" fill="#fff4ba"/></g>
+<!-- Thunder crest and pointed face rather than a robot helmet. -->
+<path d="M30 26L21 9l14 7L39 2l9 12 9-12 5 14 14-7-10 18-5 12H35z" fill="url(#gold)"/>
+<path d="M33 24l4-9 10 7 11-7 5 9-7 13H40z" fill="#f8d745"/>
+<path d="M31 23l13 4-6 7-9-5M65 23l-13 4 6 7 9-5" fill="#25272e" stroke="none"/>
+<path d="M32 26l9 2-4 3-5-2M64 26l-9 2 4 3 5-2" fill="#e8ffff" stroke="none"/>
+<path d="M37 27v3M59 27v3" stroke="#47a8c0" stroke-width="2"/>
+<path d="M43 32l5-3 5 3-5 5z" fill="#b97e1d" stroke="none"/><path d="M41 38l7 2 7-2" fill="none"/>
+<path d="M25 12l8 9M42 8l5 10M69 12l-7 9" stroke="#fff7a0"/>
+</g></svg>

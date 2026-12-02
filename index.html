@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10284b"><title>星际远征 · STARBOUND</title><link rel="stylesheet" href="style.css?v=12"></head>
+<body>
+<canvas id="world" aria-label="星际远征游戏地图"></canvas>
+<header><a href="./" class="brand">✦ <span>星际远征<small>STARBOUND EXPEDITION</small></span></a><div><button id="audio">声音：关</button><button id="fullscreen" aria-label="全屏">⛶</button><button id="pause">Ⅱ 暂停</button></div></header>
+<section class="hud" aria-label="玩家状态"><div class="level"><strong id="level">01</strong><span>探险等级</span></div><div class="vitals"><div class="bar-label"><span>生命 <b id="hp-label"></b></span><span id="biome">碧蓝绿洲</span></div><div class="bar health"><i id="hp-bar"></i></div><div class="bar-label"><span>经验 <b id="xp-label"></b></span><span>下一次升级 · 三选一</span></div><div class="bar experience"><i id="xp-bar"></i></div></div></section>
+<section class="run-stats"><div><b id="time">00:00</b><span>探索时间</span></div><div><b id="kills">0</b><span>击败精灵</span></div><div><b id="distance">0</b><span>探索距离</span></div><canvas id="minimap" width="108" height="108" aria-label="周围地图"></canvas><small id="coordinates">0, 0</small></section>
+<div id="threat" class="threat" aria-label="精灵强度"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<section class="loadout"><div class="loadout-label">武装与模块 <span id="attack-label">电光射线 · 自动攻击</span></div><div id="talents"></div></section>
+<div class="bottom-controls"><div class="keyboard-tip">WASD / 方向键移动 <span>所有技能自动释放 · 1 / 2 / 3 选择成长 · Esc 暂停</span></div><div id="combo" class="combo" role="status">自动战斗</div></div>
+<div id="joystick" aria-label="拖动摇杆移动"><i></i></div>
+<section id="modal" class="modal"><div id="menu" class="menu"><div class="eyebrow">DEEP SPACE · EXPLORATION PROGRAM</div><div class="ornament">── ✦ ──</div><h1>星际远征</h1><div class="subtitle">STARBOUND EXPEDITION</div><p>登陆未知星球，开启你的星际远征。<br>化身雷伊，掌控雷电之力，走位躲开追来的精灵群。<br>击败怪潮，收集能量，学习雷电招式，构筑你的清场组合。</p><div class="hero" aria-hidden="true"></div><button id="start" class="primary">开始探索 <span>→</span></button><div class="menu-features"><span>∞ 渐进怪潮</span><span>✦ 自动弹幕</span><span>ϟ 雷电招式</span></div><p class="instructions">所有武器与技能自动释放，移动躲避精灵群。<br>拾取经验升级，每次从三种成长中选择一种。<br>异星精灵持续进化，冰晶蛛、焰翼龙与巨兽逐渐登场。<br>生命与所有攻击随时间增强，留意预警和危险圈。</p><small id="record"></small><a class="old-game" href="puzzle-version/">回到原来的回合解谜 →</a></div><div id="dialog" hidden></div></section>
+<script src="ray-system.js?v=13"></script><script src="ray-effects.js?v=13"></script><script src="engine.js?v=13"></script><script src="adventure.js?v=13"></script>
+</body></html>
